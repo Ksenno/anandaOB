@@ -1,0 +1,46 @@
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    background-color: #359aff8f;
+    color:#334155;
+    line-height: 1.6;
+}
+
+#main-header{
+    background-color: #1e293b; 
+    color: #ffffff;
+    text-align: center;
+    margin: 2rem auto; 
+    padding: 40px 20px; 
+    border-radius: 12px; 
+    max-width: 900px;
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.2);
+}
+
+.subtitle{
+    color: rgba(255, 255, 255, 0.85);
+    margin-top: 0.5rem;
+    font-weight: 300;
+}
+
+.container{
+    max-width: 800px;
+    margin: 2rem auto 2rem;
+    padding: 0 1rem;
+}
+
+.card.active {
+    color: #f2f3f5ef;
+}
+
+.card {
+    background-color:#1e293b;
+    color: #f1f5f9;
+    padding: 30px;
+    margin-bottom: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.04), 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+a{
+    text-decoration: none;
+    color: rgb(9, 94, 250);
+}

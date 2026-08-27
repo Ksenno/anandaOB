@@ -1,0 +1,37 @@
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+}
+
+#main-header{
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    text-align: center;
+    margin: -2rem auto 3rem;
+    padding: 10px;
+    border-radius: 8px;
+    max-width: 900px;
+}
+
+.subtitle{
+    color: antiquewhite;
+    margin-top: -1rem;
+}
+
+.container{
+    max-width: 800px;
+    margin: 2rem auto 2rem;
+    padding: 0 1rem;
+    
+}
+
+.card {
+    background-color:#1f89f38f;
+    padding: 20px;
+    margin-bottom: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
